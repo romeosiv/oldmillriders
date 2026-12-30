@@ -22,7 +22,7 @@ def ecrire(url, h):
         def rel(m):
             u = m[2]
             chemin, ancre = (u.split('#') + [''])[:2]
-            if chemin.endswith('/'): chemin += 'index.html'
+            if not chemin or chemin.endswith('/'): chemin += 'index.html'
             return m[1] + haut + chemin + ('#' + ancre if ancre else '') + '"'
         h = re.sub(r'((?:href|src|poster|data-[a-z]+)=")/(?!/)([^"]*)"', rel, h)
     f = os.path.join(APERCU or '.', url.strip('/') + ('/index.html' if url.strip('/') else 'index.html') if url.endswith('/') else url.lstrip('/'))
