@@ -62,6 +62,7 @@ button,input,select{font:inherit;color:inherit}
 .carte:hover .gros{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .trip img{aspect-ratio:4/3}.trip svg{position:absolute;right:0;bottom:0;width:104px;height:104px;background:#0d0d0d}.trip svg path{fill:none;stroke:#fff;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
 .piece{background:#e5e5e5;gap:0}.piece .txt{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}.piece .txt>:last-child{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.quatre{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.demande svg{width:100%;aspect-ratio:1;background:#ff7a1a}.demande .bientot{background:#0d0d0d;color:#fff}
 .insta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(30%,180px),1fr));gap:8px}.insta a{position:relative}.insta img{width:100%;aspect-ratio:3/4;object-fit:cover}.insta svg{position:absolute;right:8px;top:8px}
 .profil{display:flex;align-items:center;gap:18px;text-decoration:none}.profil img{width:96px;height:96px;border-radius:50%}
 
