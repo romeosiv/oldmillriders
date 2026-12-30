@@ -76,7 +76,7 @@
     const voir = (k) => {
       i = (k + vues.length) % vues.length;
       const d = vues[i].dataset, m = document.createElement(d.video ? 'video' : 'img');
-      m.src = d.video || d.grande;
+      m.src = d.video || d.grande || $('img', vues[i]).src;
       if (d.video) { m.controls = true; m.autoplay = true; m.playsInline = true; } else m.alt = $('img', vues[i]).alt;
       zone.replaceChildren(m); $('p', boite).textContent = `${i + 1} sur ${vues.length}`;
     };
@@ -93,7 +93,7 @@
 
   // Page d'un trip : carte interactive, qui remplace le tracé dessiné si elle se charge
   const fond = $('.plan .fond'), trace = $('#trace');
-  if (fond && trace) {
+  if (fond && trace && fond.dataset.leaflet) {
     const base = fond.dataset.leaflet;
     const css = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: base + 'leaflet.css' });
     const js = Object.assign(document.createElement('script'), { src: base + 'leaflet.js' });

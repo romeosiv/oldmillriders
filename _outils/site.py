@@ -1,7 +1,7 @@
 """Fabrique toutes les pages du site à partir des textes ci-dessous et de trips.json.
    python3 _outils/site.py                    écrit les pages à la racine du dépôt
    python3 _outils/site.py --apercu DOSSIER   écrit une copie à ouvrir hors ligne (liens relatifs, rien n'est envoyé)"""
-import json, math, os, re, shutil, sys
+import base64, json, math, os, re, shutil, sys
 from urllib.parse import quote
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(R)
@@ -15,7 +15,8 @@ PAGES = []
 def ecrire(url, h):
     h = re.sub(r'>[^<]+', lambda m: re.sub(r' (?=[!?:;»])|(?<=«) ', '\u00a0', m[0]), h)  # espaces insécables
     if APERCU:
-        h = re.sub(r'data-grande="(/img/trips/[^"]+)\.webp"', r'data-grande="\1-p.webp"', h)
+        h = re.sub(r' data-(?:grande|leaflet)="[^"]*"', '', h)
+        h = re.sub(r'(<img[^>]* src=")/(img/[^"]+)', lambda m: m[1] + 'data:image/' + m[2].split('.')[-1] + ';base64,' + base64.b64encode(open(m[2], 'rb').read()).decode(), h)
         h = re.sub(r'<iframe class="formulaire".*?</iframe>', '<p class="blanc" style="padding:28px">Aperçu : ici s’affichera ton formulaire Google actuel.</p>', h)
         prof = url.strip('/').count('/') + 1 if url.strip('/') and url.endswith('/') else 0
         haut = '../' * prof
@@ -211,5 +212,8 @@ if not APERCU:
     open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOM}/sitemap.xml\n')
 else:
     shutil.copytree('assets', f'{APERCU}/assets', dirs_exist_ok=True)
-    shutil.copytree('img', f'{APERCU}/img', dirs_exist_ok=True, ignore=lambda d, noms: [n for n in noms if re.fullmatch(r'\d\d\.webp', n) and n[:-5] + '-p.webp' in noms])
+    shutil.rmtree(f'{APERCU}/assets/leaflet')
+    os.makedirs(f'{APERCU}/img', exist_ok=True)
+    shutil.copy('img/moulin-noir.png', f'{APERCU}/img/')
+    shutil.copy('auvergne.mp4', APERCU)
 print(len(PAGES), 'pages')
