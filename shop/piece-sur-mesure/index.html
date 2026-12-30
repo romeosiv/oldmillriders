@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demander une pièce sur mesure | Old Mill Riders</title>
+<meta name="description" content="Une pièce moto introuvable ? Décrivez-la avec des photos, on regarde si elle peut s’imprimer en 3D et on vous envoie un devis.">
+<link rel="canonical" href="https://oldmillriders.fr/shop/piece-sur-mesure/">
+<meta property="og:title" content="Demander une pièce sur mesure | Old Mill Riders">
+<meta property="og:description" content="Une pièce moto introuvable ? Décrivez-la avec des photos, on regarde si elle peut s’imprimer en 3D et on vous envoie un devis.">
+<meta property="og:image" content="https://oldmillriders.fr/img/accueil.webp">
+<meta property="og:url" content="https://oldmillriders.fr/shop/piece-sur-mesure/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/img/moulin-noir.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="site noir pad"><a class="nom" href="/"><img src="/img/moulin-blanc.png" alt="">Old Mill Riders</a>
+<nav aria-label="Menu principal"><a href="/shop/" aria-current=page>Shop</a><a href="/trips/">Trips</a><a href="/la-bande/">La Bande</a><a class="icone" href="https://www.instagram.com/old_mill_riders/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></nav></header>
+<main id="contenu">
+<section class="noir pad bloc"><a class="lien" href="/shop/">Retour au shop</a><h1 style="margin-block:12px 20px">Demander une pièce</h1><p class="grand etroit">Elle est cassée, introuvable, ou elle n’existe pas encore ? Dis-nous ce qu’il te faut. On regarde si ça peut s’imprimer en 3D et on t’envoie un devis. La demande est gratuite et ne t’engage à rien.</p></section>
+<section class="pad bloc"><form class="devis" action="https://formsubmit.co/team@oldmillriders.fr" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="Demande de pièce 3D"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://oldmillriders.fr/shop/demande-recue/"><input class="piege" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Ton nom<input name="Nom" autocomplete="name" required></label>
+<label>Ton e-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Ta moto<input name="Moto" placeholder="Marque, modèle, année" required></label>
+<label>Combien de pièces ?<input type="number" name="Quantité" value="1" min="1" max="99" required></label>
+<label class="large">La pièce qu’il te faut<textarea name="Pièce" placeholder="À quoi elle sert, où elle se monte, ce qui ne va pas avec l’ancienne…" required></textarea></label>
+<label>Ses dimensions, si tu les as<input name="Dimensions" placeholder="Par exemple 80 × 40 × 12 mm"></label>
+<label>Sa référence, si tu la connais<input name="Référence"></label>
+<label>Elle doit être<select name="Souplesse" required><option value="">Choisir</option><option>Rigide</option><option>Souple, comme du caoutchouc</option><option>Je ne sais pas</option></select></label>
+<label>Elle sera montée<select name="Emplacement" required><option value="">Choisir</option><option>Dehors, au soleil et à la pluie</option><option>Près du moteur ou de l’échappement</option><option>À l’abri, loin de la chaleur</option><option>Je ne sais pas</option></select></label>
+<fieldset class="large"><legend style="padding:0;margin-bottom:6px">Des photos, jusqu’à trois</legend><small>La pièce, son emplacement sur la moto, et si possible une règle à côté.</small><input type="file" name="photo1" accept="image/*" aria-label="Photo 1"><input type="file" name="photo2" accept="image/*" aria-label="Photo 2"><input type="file" name="photo3" accept="image/*" aria-label="Photo 3"></fieldset>
+<label class="large case"><input type="checkbox" name="Accord" value="Oui" required><span>J’accepte que ces informations servent à préparer mon devis. <a href="/confidentialite/">Confidentialité</a></span></label>
+<p class="large" role="alert"></p>
+<div class="large"><button class="b plein" style="min-height:58px">Envoyer ma demande</button></div>
+<p class="large"><small>On ne fabrique pas de pièce de freinage, de direction ou de suspension. Le formulaire ne marche pas ? Écris-nous à <a href="mailto:team@oldmillriders.fr?subject=Demande%20de%20pi%C3%A8ce%203D">team@oldmillriders.fr</a>.</small></p>
+</form></section>
+</main>
+<footer class="pied pad"><span class="lien">Old Mill Riders, Lyon</span><ul><li><a class="lien" href="mailto:team@oldmillriders.fr">team@oldmillriders.fr</a></li><li><a class="lien" href="/mentions-legales/">Mentions légales</a></li><li><a class="lien" href="/confidentialite/">Confidentialité</a></li></ul></footer>
+</body>
+</html>
