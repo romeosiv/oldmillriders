@@ -1,0 +1,1401 @@
+[
+ {
+  "n": 1,
+  "slug": "chartreuse-grandes-rousses",
+  "titre": "Entre Chartreuse et massif des Grandes Rousses",
+  "region": "Alpes",
+  "km": 504,
+  "jours": 2.0,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "1 854 m",
+  "paysages": [
+   "foret",
+   "montagne"
+  ],
+  "texte": "Une virée de 2 jours au cœur du massif de la Chartreuse puis des Grandes Rousses. Entre forêts humides et cols étroits. On traverse d’abord la Chartreuse pour arriver en fin de journée à Chamrousse. Le lendemain on pousse jusqu’à l’Alpe d’Huez et ses mythiques lacets pour ensuite revenir sur Grenoble et profiter d’un bon restaurant. Puis retour tranquille sur Lyon, des paysages plein la tête.",
+  "gpx": "roadbook-chartreusealpes.gpx",
+  "points_de_passage": false,
+  "couverture": "IMG_9380.JPEG",
+  "sources": [
+   "IMG_9380.JPEG",
+   "IMG_9384.JPEG",
+   "IMG_9385.JPEG",
+   "IMG_9387.JPEG",
+   "IMG_9392.JPEG",
+   "IMG_9393.JPEG",
+   "IMG_9416.JPEG",
+   "IMG_9423.JPEG",
+   "IMG_9425.JPEG",
+   "IMG_7860.JPEG",
+   "IMG_9375.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "09",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "10",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "11",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "route-des-grandes-alpes-jour-1",
+  "titre": "RDGA Jour 1 – De Thonon à Beaufort",
+  "region": "Alpes",
+  "km": 145,
+  "jours": 0.5,
+  "niveau": "Intermédiaire",
+  "terrain": "Route",
+  "altitude": "1 659 m",
+  "paysages": [
+   "montagne",
+   "eau"
+  ],
+  "texte": "Premier tronçon de la Route des Grandes Alpes. Entre Thonon et Beaufort. Après avoir roulé jusqu’à Thonon depuis Lyon, petit ravitaillement avant de repartir. On suit la Dranse jusqu’à Morzine avant d’attaquer quelques kilomètres puis, plus loin, le premier col, le col de la Colombière. Suivront ensuite La Croix de Fer, le col des Saisies et Beaufort.",
+  "gpx": "j1-rdga-thonon-les-bains-beaufort.gpx",
+  "points_de_passage": false,
+  "couverture": "rdgaj1.JPEG",
+  "sources": [
+   "rdgaj1.JPEG",
+   "j1rdga1.JPEG",
+   "j1rdga2.JPEG",
+   "j1rdga3.JPEG",
+   "j1rdga4.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "route-des-grandes-alpes-jour-2",
+  "titre": "RDGA Jour 2 – De Beaufort à Briançon",
+  "region": "Alpes",
+  "km": 493,
+  "jours": 1.0,
+  "niveau": "Confirmé",
+  "terrain": "Route",
+  "altitude": "2 753 m",
+  "paysages": [
+   "montagne"
+  ],
+  "texte": "Pour cette deuxième journée sur la route des Grandes Alpes on se lève tôt. On monte en altitude, pensez à vous couvrir ! Un arrêt au lac de Roselend, puis direction le col du Saint Bernard et le col de l’Iseran. Ensuite ça grimpe direction le Galibier puis le Lautaret. On en prend plein les yeux… Pour redescendre ensuite vers Briançon. Pour dormir, je vous conseille la vallée de la Clarée. Le soir profitez d’une petite tartiflette dans la vieille ville de Briançon !",
+  "gpx": "j2-rdga-beaufort-briancon.gpx",
+  "points_de_passage": false,
+  "couverture": "j2rdga8.JPEG",
+  "sources": [
+   "j2rdga1.JPEG",
+   "j2rdga2.JPEG",
+   "j2rdga3.JPEG",
+   "j2rdga4.JPEG",
+   "j2rdga5.JPEG",
+   "j2rdga6.JPEG",
+   "j2rdga7.JPEG",
+   "j2rdga8.JPEG",
+   "j2rdga9.JPEG",
+   "j2rdga10.JPEG",
+   "j2rdga11.JPEG",
+   "j2rdga12.JPEG",
+   "j2rdga13.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "08",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "09",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "10",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "11",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "12",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "13",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "route-des-grandes-alpes-jour-3",
+  "titre": "RDGA Jour 3 – De Briançon à Jausiers",
+  "region": "Alpes",
+  "km": 230,
+  "jours": 1.0,
+  "niveau": "Intermédiaire",
+  "terrain": "Route",
+  "altitude": "2 364 m",
+  "paysages": [
+   "montagne"
+  ],
+  "texte": "Troisième journée sur la Route des Grandes Alpes. Un col mythique et des paysages lunaires : le col de l’Izoard. On a ensuite la très belle route de Ceillac qui mérite un aller-retour. Enfin le col de Vars. Poussez jusqu’à Barcelonnette. L’été la place du centre ville est plutôt animée. En septembre a lieu le mythique Trail adventure motofestival.",
+  "gpx": "j3-rdga-briancon-jausiers.gpx",
+  "points_de_passage": false,
+  "couverture": "j3rdga5.JPEG",
+  "sources": [
+   "j3rdga1.JPEG",
+   "j3rdga2.JPEG",
+   "j3rdga3.JPEG",
+   "j3rdga4.JPEG",
+   "j3rdga5.JPEG",
+   "j3rdga6.JPEG",
+   "j3rdga7.JPEG",
+   "j3rdga8.JPEG",
+   "j3rdga9.JPEG",
+   "j3rdga10.JPG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "09",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "10",
+    "w": 1500,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "route-des-grandes-alpes",
+  "titre": "La Route des Grandes Alpes en 4 jours",
+  "region": "Alpes",
+  "km": 868,
+  "jours": 4.0,
+  "niveau": "Confirmé",
+  "terrain": "Route",
+  "altitude": "2 753 m",
+  "paysages": [
+   "eau",
+   "foret",
+   "montagne"
+  ],
+  "texte": "La Route des Grandes Alpes, c’est un tracé mythique qui traverse les Alpes du nord au sud. On vous met ici le parcours complet que nous avions effectué sur 4 jours. N’oubliez pas d’inclure à cet itinéraire la route jusqu’à Thonon puis le retour depuis Barcelonnette. Moins sympa mais à prendre en compte !",
+  "gpx": "rdga4jrs.gpx",
+  "points_de_passage": false,
+  "couverture": "j2rdga9.JPEG",
+  "sources": [
+   "rdgaj1.JPEG",
+   "j1rdga1.JPEG",
+   "j1rdga2.JPEG",
+   "j1rdga3.JPEG",
+   "j1rdga4.JPEG",
+   "j2rdga1.JPEG",
+   "j2rdga2.JPEG",
+   "j2rdga3.JPEG",
+   "j2rdga4.JPEG",
+   "j2rdga5.JPEG",
+   "j2rdga6.JPEG",
+   "j2rdga7.JPEG",
+   "j2rdga8.JPEG",
+   "j2rdga9.JPEG",
+   "j2rdga10.JPEG",
+   "j2rdga11.JPEG",
+   "j2rdga12.JPEG",
+   "j2rdga13.JPEG",
+   "j3rdga1.JPEG",
+   "j3rdga2.JPEG",
+   "j3rdga3.JPEG",
+   "j3rdga4.JPEG",
+   "j3rdga5.JPEG",
+   "j3rdga6.JPEG",
+   "j3rdga7.JPEG",
+   "j3rdga8.JPEG",
+   "j3rdga9.JPEG",
+   "j3rdga10.JPG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "09",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "10",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "11",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "12",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "13",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "14",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "15",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "16",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "17",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "18",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "19",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "20",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "21",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "22",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "23",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "24",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "25",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "26",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "27",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "28",
+    "w": 1500,
+    "h": 1000
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "volcans-d-auvergne",
+  "titre": "Volcans d’Auvergne, Puy de Dôme et Cantal",
+  "region": "Auvergne",
+  "km": 335,
+  "jours": 1.0,
+  "niveau": "Intermédiaire",
+  "terrain": "Route",
+  "altitude": "1 569 m",
+  "paysages": [
+   "montagne"
+  ],
+  "texte": "À l’occasion de l’ACES Experience, on a fait la boucle historique. Un peu plus de 330 km entre le Puy de Dôme et le Cantal, entre lacs, volcans, et plaines immenses. Arrêtez-vous pour déguster une bonne truffade à Murat ! Veillez à bien visser vos disques quand vous reprendrez la route (comprendra qui pourra !). Un arrêt de rigueur au Puy Mary pour ensuite redescendre sur Salers. Ensuite on s’est un peu perdus sur le retour ! On vous épargne ça, vous trouverez ici la boucle complète.",
+  "gpx": "auvergnepddcantal.gpx",
+  "points_de_passage": false,
+  "couverture": "auv2.JPEG",
+  "sources": [
+   "auv1.JPEG",
+   "auv2.JPEG",
+   "auv3.JPEG",
+   "auv4.JPEG",
+   "auv5.JPEG",
+   "auv6.jpg",
+   "auv7.JPEG",
+   "auv8.jpg",
+   "auv9.jpg",
+   "auv10.jpg",
+   "auvergne.mp4"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1025,
+    "h": 683
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1025,
+    "h": 683
+   },
+   {
+    "f": "09",
+    "w": 1025,
+    "h": 683
+   },
+   {
+    "f": "10",
+    "w": 1025,
+    "h": 683
+   },
+   {
+    "f": "11",
+    "w": 940,
+    "h": 698,
+    "video": "auvergne.mp4"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "trail-offroad-beaujolais",
+  "titre": "Trail offroad en Beaujolais",
+  "region": "Beaujolais",
+  "km": 120,
+  "jours": 0.5,
+  "niveau": "Confirmé",
+  "terrain": "Chemins",
+  "altitude": "1 014 m",
+  "paysages": [
+   "foret"
+  ],
+  "texte": "On sort les anciennes à crampons sur ce tracé offroad ! Itinéraire en Beaujolais, entre vignes, collines et bois. Un bel itinéraire qui sent bon la liberté ! Attention certaines montées sont techniques : prévoyez crash bars et tenues adéquates pour ce tracé.",
+  "gpx": "moireLe BoisdOingt.gpx",
+  "points_de_passage": true,
+  "couverture": "trail3.JPEG",
+  "sources": [
+   "trail1.JPEG",
+   "trail2.JPEG",
+   "trail3.JPEG",
+   "trail4.JPEG",
+   "trail5.JPEG",
+   "trail6.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1141,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "cap-corse",
+  "titre": "Balade en Cap Corse",
+  "region": "Corse",
+  "km": 150,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "361 m",
+  "paysages": [
+   "eau"
+  ],
+  "texte": "Arrivée en terre corse à Bastia par le ferry pris la veille à Toulon, départ au petit matin vers le Cap Corse. La mer à l’horizon, les points de vue escarpés, les plages… Que demander de plus ? Fin de l’itinéraire à l’Île-Rousse, où vous pourrez en profiter pour aller piquer une tête. N’oubliez pas, en Corse, on compte les trajets en heures, pas en kilomètres.",
+  "gpx": "capcorse.gpx",
+  "points_de_passage": false,
+  "couverture": "capcorse8.jpg",
+  "sources": [
+   "capcorse1.jpg",
+   "capcorse2.jpg",
+   "capcorse3.jpg",
+   "capcorse4.jpg",
+   "capcorse5.jpg",
+   "capcorse6.jpg",
+   "capcorse8.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "03",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "ile-rousse-porto",
+  "titre": "Corse côte Ouest, de L’Île-Rousse à Porto",
+  "region": "Corse",
+  "km": 109,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "397 m",
+  "paysages": [
+   "eau"
+  ],
+  "texte": "Deuxième jour sur l’île, le temps se gâte… On prend la route, mais pas le temps de traîner, la pluie commence à tomber. Après un rapide arrêt à Calvi, on emprunte une route tortueuse jusqu’à Porto, où s’enchaînent les panoramas. Arrivé à Porto, arrêt au resto pour du poisson grillé ! Une journée plutôt tranquille, qui s’écourte assez tôt pour cause de mauvais temps !",
+  "gpx": "ilerousseporto.gpx",
+  "points_de_passage": false,
+  "couverture": "j2c2.jpg",
+  "sources": [
+   "j2c.jpg",
+   "j2c2.jpg",
+   "j2c3.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1500,
+    "h": 1125
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "slug": "porto-propriano",
+  "titre": "Corse côte Ouest, de Porto à Propriano",
+  "region": "Corse",
+  "km": 155,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "484 m",
+  "paysages": [
+   "eau"
+  ],
+  "texte": "Le beau temps est de retour, on part direction le sud ! On longe la côte, et la mer ne nous quitte jamais : les mythiques calanques de Piana, les plages et l’eau turquoise. Arrêt à Ajaccio pour se restaurer et visiter. On arrive en fin de journée à Propriano, dans un petit camping en bord de mer… C’est déjà l’heure de l’apéro.",
+  "gpx": "portopropriano.gpx",
+  "points_de_passage": false,
+  "couverture": "IMG_20210525_125945.jpg",
+  "sources": [
+   "IMG_20210525_192848.jpg",
+   "IMG_20210525_193131.jpg",
+   "IMG_20210525_130146.jpg",
+   "IMG_20210525_112206.jpg",
+   "IMG_20210525_112212.jpg",
+   "IMG_20210525_112214.jpg",
+   "IMG_20210525_125945.jpg",
+   "IMG_20210525_173950.jpg",
+   "IMG_20210525_174036.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "09",
+    "w": 1500,
+    "h": 1125
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "corte-restonica",
+  "titre": "Corse, direction Corte et la Restonica",
+  "region": "Corse",
+  "km": 158,
+  "jours": 1.0,
+  "niveau": "Intermédiaire",
+  "terrain": "Route",
+  "altitude": "1 312 m",
+  "paysages": [
+   "eau",
+   "foret",
+   "montagne"
+  ],
+  "texte": "Troisième jour de voyage : on quitte les côtes pour les terres. Les virages et les routes tortueuses s’enchaînent. Vous ne croiserez pas grand monde sur la route ; attention aux cochons et aux sangliers qui peuvent traverser ! Un arrêt à Bocca di Sorba s’impose pour le panorama. Ensuite, direction Corte, ancienne capitale historique et culturelle de la Corse. Enfin, poussez jusqu’à la Restonica. Attention, la route est très escarpée.",
+  "gpx": "j4corse.gpx",
+  "points_de_passage": false,
+  "couverture": "IMG_20210527_103525.jpg",
+  "sources": [
+   "IMG_20210526_162336.jpg",
+   "IMG_20210527_104215.jpg",
+   "IMG_20210526_162138.jpg",
+   "IMG_20210526_162140.jpg",
+   "IMG_20210526_182556.jpg",
+   "IMG_20210526_202037.jpg",
+   "IMG_20210527_103525.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 494
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "corse-mer-et-montagne",
+  "titre": "La Corse entre mer et montagne",
+  "region": "Corse",
+  "km": 639,
+  "jours": 5.0,
+  "niveau": "Intermédiaire",
+  "terrain": "Route",
+  "altitude": "1 312 m",
+  "paysages": [
+   "eau",
+   "foret",
+   "montagne"
+  ],
+  "texte": "La Corse, c’est souvent un rêve de motard où l’on peut profiter des routes du bord de mer et des routes de montagne. La multitude de paysages la rend unique. Nous étions partis pour six jours et tout est passé si vite ! On vous épargne le dernier jour, qui consiste à rejoindre Bastia. Pour ce trip, prenez bien en compte l’aller-retour Lyon – port de départ (Toulon ici) et les nuits à bord du ferry. Cinq jours sur place et deux jours de voyage.",
+  "gpx": "corse.gpx",
+  "points_de_passage": false,
+  "couverture": "corte.jpg",
+  "sources": [
+   "capcorse1.jpg",
+   "capcorse2.jpg",
+   "capcorse3.jpg",
+   "capcorse4.jpg",
+   "capcorse5.jpg",
+   "capcorse6.jpg",
+   "capcorse8.jpg",
+   "j2c.jpg",
+   "j2c2.jpg",
+   "j2c3.jpg",
+   "IMG_20210525_192848.jpg",
+   "IMG_20210525_193131.jpg",
+   "IMG_20210525_130146.jpg",
+   "IMG_20210525_112206.jpg",
+   "IMG_20210525_112212.jpg",
+   "IMG_20210525_112214.jpg",
+   "IMG_20210525_125945.jpg",
+   "IMG_20210525_173950.jpg",
+   "IMG_20210525_174036.jpg",
+   "IMG_20210526_162336.jpg",
+   "IMG_20210527_104215.jpg",
+   "IMG_20210526_162138.jpg",
+   "IMG_20210526_162140.jpg",
+   "IMG_20210526_182556.jpg",
+   "IMG_20210526_202037.jpg",
+   "IMG_20210527_103525.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "03",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "08",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "09",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "10",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "11",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "12",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "13",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "14",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "15",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "16",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "17",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "18",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "19",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "20",
+    "w": 1500,
+    "h": 494
+   },
+   {
+    "f": "21",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "22",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "23",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "24",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "25",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "26",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "dordogne-perigord-noir",
+  "titre": "Le long de la Dordogne en Périgord Noir",
+  "region": "Lot et Dordogne",
+  "km": 148,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "384 m",
+  "paysages": [
+   "eau"
+  ],
+  "texte": "Sur cet itinéraire, on voyage dans le temps en suivant la Dordogne. D’abord Souillac, porte d’entrée de la Dordogne. On perd le fleuve de vue pour s’arrêter à Rocamadour, la cité perchée. Viendra ensuite la bastide de Domme et sa vue imprenable sur la Dordogne. Le village médiéval de La Roque-Gageac, puis le château de Castelnaud, qui domine les bords du cours d’eau. Enfin, Sarlat-la-Canéda, capitale du Périgord Noir, cité historique chargée d’histoire. Ici, prenez le temps – même quelques jours – pour visiter, vous restaurer et profiter : il y a tellement à faire !",
+  "gpx": "dordogneperigord.gpx",
+  "points_de_passage": false,
+  "couverture": "dordogne1.JPEG",
+  "sources": [
+   "dordogne1.JPEG",
+   "dordogne2.JPEG",
+   "dordogne3.JPEG",
+   "dordogne4.JPEG",
+   "dordogne5.JPEG",
+   "dordogne6.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 1126,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "slug": "balade-en-foret",
+  "titre": "Balade en forêt",
+  "region": "Beaujolais",
+  "km": 65,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Chemins",
+  "altitude": "667 m",
+  "paysages": [
+   "foret"
+  ],
+  "texte": "Une sortie offroad assez simple sans piège et pas très technique. Pour commencer les chemins sans se faire peur !",
+  "gpx": "civrieux-dazergues.gpx",
+  "points_de_passage": false,
+  "couverture": "IMG_7019.JPEG",
+  "sources": [
+   "IMG_7012.JPEG",
+   "IMG_7013.JPEG",
+   "IMG_7019.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "villages-lot-correze",
+  "titre": "Villages oubliés entre Lot et Corrèze",
+  "region": "Lot et Dordogne",
+  "km": 186,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "482 m",
+  "paysages": [
+   "eau"
+  ],
+  "texte": "Entre le Lot et la Corrèze, on traverse ici des vallées oubliées, des châteaux esseulés et des villages inconnus… Un arrêt inévitable est à prévoir à Collonges-la-Rouge, construite en grès rouge qui lui donne sa couleur si particulière. Je vous conseille de passer une nuit au camping Les Vallons d’Estivaux, un lieu simple et calme géré par Franck et Gwendoline. Le soir, allez faire connaissance avec le reste des voyageurs autour d’une bonne bière locale ! Vous pouvez aller jusqu’à Limoges, ville de Matthieu ! Mais bon, qu’on se le dise : c’est moins bien que Clermont !",
+  "gpx": "correze.gpx",
+  "points_de_passage": false,
+  "couverture": "IMG_2476.JPEG",
+  "sources": [
+   "IMG_2460.JPEG",
+   "IMG_2463.JPEG",
+   "IMG_2469.JPEG",
+   "IMG_2470.JPEG",
+   "IMG_2476.JPEG",
+   "IMG_2485.JPEG",
+   "IMG_2486.JPEG"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "03",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "04",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "05",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "slug": "boucle-du-mont-blanc",
+  "titre": "La boucle du Mont-Blanc",
+  "region": "Alpes",
+  "km": 450,
+  "jours": 1.0,
+  "niveau": "Confirmé",
+  "terrain": "Route",
+  "altitude": "2 478 m",
+  "paysages": [
+   "eau",
+   "montagne"
+  ],
+  "texte": "Ludo, voyageur insatiable, nous propose ici un parcours de 450 km au départ d’Annecy qui combine routes sinueuses, cols mythiques (Semnoz, Cormet de Roselend, Petit et Grand-Saint-Bernard, col des Montets, Aravis, etc.) et paysages alpins à couper le souffle. Chaque virage, chaque montée est une invitation à l’évasion et à la découverte. Que vous soyez motard expérimenté ou amateur de belles routes, ce tour du Mont-Blanc est une aventure à ne pas manquer.",
+  "gpx": "bouclemontblanc.gpx",
+  "points_de_passage": false,
+  "couverture": "mb12.jpg",
+  "sources": [
+   "mb1.jpeg",
+   "mb2.jpeg",
+   "mb3.jpeg",
+   "mb4.jpeg",
+   "mb5.jpeg",
+   "mb6.jpeg",
+   "mb7.jpeg",
+   "mb8.jpeg",
+   "mb9.jpeg",
+   "mb10.jpeg",
+   "mb11.jpeg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "02",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "03",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "04",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "05",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "07",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "08",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "09",
+    "w": 1500,
+    "h": 1125
+   },
+   {
+    "f": "10",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "11",
+    "w": 1500,
+    "h": 1125
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "slug": "beaujolais-vignobles",
+  "titre": "Entre vignobles et Beaujolais vert",
+  "region": "Beaujolais",
+  "km": 131,
+  "jours": 0.5,
+  "niveau": "Débutant",
+  "terrain": "Route",
+  "altitude": "750 m",
+  "paysages": [
+   "foret",
+   "montagne"
+  ],
+  "texte": "Une balade entre les vignobles et le Beaujolais vert qui vous permettra d’apprécier deux visages de cette belle région. On avait pu découvrir ce tracé avec Le KargoKulte lors d’un pot Kargo. Soleil couchant du mois de juin, motos rutilantes et vignes verdoyantes... Que de bons souvenirs que vous pouvez retrouver sur notre Insta en vidéo ! On est reparti durant une journée d’hiver ensoleillée, c’était toujours aussi beau, mais un peu moins chaleureux !",
+  "gpx": "baladeroutebeaujolais.gpx",
+  "points_de_passage": true,
+  "couverture": "bj1.jpg",
+  "sources": [
+   "bj1.jpg",
+   "bj2.jpg",
+   "bj3.jpg",
+   "bj4.jpg",
+   "bj6.jpg",
+   "bj7.jpg"
+  ],
+  "photos": [
+   {
+    "f": "01",
+    "w": 1125,
+    "h": 1500
+   },
+   {
+    "f": "02",
+    "w": 689,
+    "h": 919
+   },
+   {
+    "f": "03",
+    "w": 689,
+    "h": 919
+   },
+   {
+    "f": "04",
+    "w": 517,
+    "h": 919
+   },
+   {
+    "f": "05",
+    "w": 689,
+    "h": 919
+   },
+   {
+    "f": "06",
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ }
+]
