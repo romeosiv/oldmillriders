@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ajouter un trip | Old Mill Riders</title>
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://tile.openstreetmap.org; connect-src 'self' https://api.github.com https://geo.api.gouv.fr; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://tile.openstreetmap.org; connect-src 'self' https://api.github.com https://geo.api.gouv.fr https://nominatim.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'">
 <link rel="icon" type="image/png" href="../img/moulin-noir.png">
 <link rel="apple-touch-icon" href="../img/appli-180.png">
 <link rel="manifest" href="appli.webmanifest">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="ajouter.css">
-<script src="ajouter.js" defer></script>
+<script src="ajouter.js?v=2" defer></script>
 </head>
 <body>
 <header class="site noir pad"><a class="nom" href="../"><img src="../img/moulin-blanc.png" alt="">Old Mill Riders</a></header>
@@ -27,7 +27,7 @@
 <div id="plan"></div>
 <label class="case"><input type="checkbox" id="couper"><span>Cacher les 500 premiers et les 500 derniers mètres, par exemple si tu pars de chez toi</span></label>
 <div><strong id="villes-titre">Villes affichées sur la carte</strong><div id="villes" class="rang"></div>
-<div class="ligne"><input id="ville" aria-label="Ajouter une ville" placeholder="Ajouter une ville"><button type="button" class="b" id="ville-plus">Ajouter</button></div><p id="ville-info" role="status"></p></div>
+<div class="ligne"><input id="ville" aria-label="Ajouter une ville" placeholder="Ajouter une ville"><button type="button" class="b" id="ville-plus">Ajouter</button></div><p id="ville-info" role="status"></p><p><small>Villes : <a href="https://www.geonames.org">GeoNames</a>, geo.api.gouv.fr et <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</small></p></div>
 </div></fieldset>
 
 <fieldset class="etape blanc"><legend class="gros">2. Les photos</legend>

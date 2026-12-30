@@ -1,0 +1,34 @@
+Bay Roberts	47.5999	-53.2648	13737
+Bay St. George South	48.2278	-58.8416	1103
+Bonavista	48.6499	-53.1147	3658
+Botwood	49.1499	-55.3482	2940
+Burgeo	47.6167	-57.6152	1627
+Carbonear	47.7332	-53.2148	6814
+Catalina	48.5166	-53.0814	1352
+Channel-Port aux Basques	47.5729	-59.1381	4220
+Clarenville-Shoal Harbour	48.1805	-53.9698	3478
+Conception Bay South	47.4999	-52.9981	17087
+Corner Brook	48.9500	-57.9520	18693
+Deer Lake	49.1667	-57.4316	4602
+Fogo Island	49.7165	-54.1698	2244
+Gambo	48.7832	-54.2148	1614
+Glace Bay	46.1970	-59.9570	19968
+Goulds	47.4553	-52.7755	4418
+Grand Bank	47.0999	-55.7650	4623
+Grand Falls-Windsor	48.9332	-55.6649	12076
+Harbour Breton	47.4832	-55.7983	1898
+Lewisporte	49.2499	-55.0482	2174
+Marystown	47.1666	-55.1483	2697
+Miquelon	47.0975	-56.3814	1141
+Mount Pearl	47.5166	-52.7814	24671
+Pasadena	49.0167	-57.5984	2248
+Saint-Augustin	51.2260	-58.6502	3961
+Saint-Pierre	46.7791	-56.1773	6200
+Springdale	49.4999	-56.0649	2080
+St. Anthony	51.3704	-55.5974	2049
+St. John's	47.5649	-52.7093	99182
+Stephenville	48.5500	-58.5818	6278
+Stephenville Crossing	48.5000	-58.4318	1183
+Torbay	47.6666	-52.7313	3097
+Upper Island Cove	47.6499	-53.2148	1142
+Wabana	47.6332	-52.9481	2362

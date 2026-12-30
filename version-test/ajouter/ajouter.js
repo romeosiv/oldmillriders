@@ -117,22 +117,54 @@
     }
     return best;
   };
+  const court = (n) => n.replace(/'/g, '’').replace(/^Saint(e?)-/, 'St$1-');
+  const situer = (n, la, lo, hab) => { const [d, p, rang] = proche(la, lo); return { n: court(n), hab, d, p, rang }; };
+  // Communes françaises, même les plus petites
+  const enFrance = () => gpx.trace.some(([la, lo]) => la > 41.2 && la < 51.2 && lo > -5.3 && lo < 9.7);
   const communes = async (q) => {
     const r = await fetch('https://geo.api.gouv.fr/communes?fields=nom,population,mairie,centre&format=json&' + q, { signal: AbortSignal.timeout(12000) });
     if (!r.ok) throw new Error('communes ' + r.status);
-    return (await r.json()).map((c) => { const [lo, la] = (c.mairie || c.centre).coordinates, [d, p, rang] = proche(la, lo); return { n: c.nom.replace(/'/g, '’').replace(/^Saint(e?)-/, 'St$1-'), hab: c.population || 0, d, p, rang }; });
+    return (await r.json()).map((c) => { const [lo, la] = (c.mairie || c.centre).coordinates; return situer(c.nom, la, lo, c.population || 0); });
+  };
+  // Villes de tous les pays, plus de 1 000 habitants (dossier villes/) : on ne lit que les carrés de 20 degrés traversés
+  const carres = new Map();
+  const monde = async () => {
+    const cles = new Set(gpx.trace.flatMap(([la, lo]) => [-.05, .05].flatMap((a) => [-.1, .1].map((o) => Math.floor((la + a) / 20) + '_' + Math.floor((lo + o) / 20)))));
+    const b = gpx.trace.reduce((m, [la, lo]) => [Math.min(m[0], la), Math.max(m[1], la), Math.min(m[2], lo), Math.max(m[3], lo)], [90, -90, 180, -180]);
+    const L = await Promise.all([...cles].map(async (k) => {
+      if (!carres.has(k)) { const r = await fetch(`villes/${k}.txt`); if (!r.ok && r.status !== 404) throw new Error('villes ' + r.status); carres.set(k, r.ok ? (await r.text()).trim().split('\n').map((l) => l.split('\t')) : []); }
+      return carres.get(k);
+    }));
+    return L.flat().filter(([, la, lo]) => +la > b[0] - .05 && +la < b[1] + .05 && +lo > b[2] - .1 && +lo < b[3] + .1);
+  };
+  // Dernier recours pour un village absent des deux listes, ou un nom écrit en français (Londres)
+  const osm = async (q) => {
+    const b = gpx.trace.reduce((m, [la, lo]) => [Math.min(m[0], lo), Math.max(m[1], la), Math.max(m[2], lo), Math.min(m[3], la)], [180, -90, -180, 90]);
+    const r = await fetch('https://nominatim.openstreetmap.org/search?' + new URLSearchParams({ q, format: 'jsonv2', limit: 10, 'accept-language': 'fr', bounded: 1, layer: 'address', viewbox: [b[0] - .1, b[1] + .1, b[2] + .1, b[3] - .1].join(',') }), { signal: AbortSignal.timeout(12000) });
+    if (!r.ok) throw new Error('osm ' + r.status);
+    return (await r.json()).filter((x) => x.category === 'place' || x.category === 'boundary').map((x) => situer(x.name, +x.lat, +x.lon, 0));
   };
   const ranger = (L) => L.sort((a, b) => a[3] - b[3]);
   const villeDe = (c) => [c.n, +c.p[0].toFixed(4), +c.p[1].toFixed(4), c.rang];
   const chercherVilles = async (tour) => {
     const g = gpx, info = $('#ville-info'); info.textContent = 'Je cherche les villes traversées…';
     try {
-      const pas = g.trace.length > 40 ? Array.from({ length: 40 }, (_, i) => g.trace[Math.round(i * (g.trace.length - 1) / 39)]) : g.trace, vus = new Map();
-      for (let i = 0; i < pas.length; i += 8) {
-        const lots = await Promise.all(pas.slice(i, i + 8).map(([la, lo]) => communes(`lat=${la.toFixed(4)}&lon=${lo.toFixed(4)}`)));
+      const vus = new Map(); let panne = 0;
+      const noter = (c) => { if (c.d < 3000 && !(vus.get(c.n)?.hab > c.hab)) vus.set(c.n, c); };
+      await monde().then((L) => tour === tourGpx && L.forEach(([n, la, lo, hab]) => noter(situer(n, +la, +lo, +hab)))).catch(() => { panne++; });
+      if (tour !== tourGpx) return;
+      if (enFrance()) {
+        const pas = g.trace.length > 40 ? Array.from({ length: 40 }, (_, i) => g.trace[Math.round(i * (g.trace.length - 1) / 39)]) : g.trace;
+        try {
+          for (let i = 0; i < pas.length; i += 8) {
+            const lots = await Promise.all(pas.slice(i, i + 8).map(([la, lo]) => communes(`lat=${la.toFixed(4)}&lon=${lo.toFixed(4)}`)));
+            if (tour !== tourGpx) return;
+            lots.flat().forEach(noter);
+          }
+        } catch { panne++; }
         if (tour !== tourGpx) return;
-        lots.flat().forEach((c) => c.d < 3000 && vus.set(c.n, c));
       }
+      if (panne && !vus.size) throw new Error('villes');
       const b = bornes(g.trace), ecart = metres([b[0], b[2]], [b[1], b[3]]) * .13, choix = [];
       [...vus.values()].sort((a, c) => c.hab - a.hab).forEach((c) => { if (choix.length < 7 && choix.every((o) => metres(o.p, c.p) > ecart)) choix.push(c); });
       villes = ranger(choix.map(villeDe)); plan();
@@ -157,9 +189,16 @@
   const ajouterVille = async () => {
     const q = $('#ville').value.trim(), info = $('#ville-info'); if (!q || !gpx) return;
     info.textContent = 'Je cherche…';
+    const tour = tourGpx, simple = slugDe(court(q)); let panne = 0;
+    const pres = (L) => L.filter((c) => c.d <= 5000).sort((a, b) => (slugDe(b.n) === simple) - (slugDe(a.n) === simple) || a.d - b.d)[0];
+    const essayer = async (f) => { try { return pres(await f()); } catch { panne++; } };
     try {
-      const c = (await communes('boost=population&limit=10&nom=' + encodeURIComponent(q))).sort((a, b) => a.d - b.d)[0];
-      if (!c || c.d > 5000) return void (info.textContent = `Je ne trouve pas « ${q} » à moins de 5 km du tracé.`);
+      const c = await essayer(async () => (await monde()).filter(([n]) => slugDe(court(n)).startsWith(simple)).map(([n, la, lo, hab]) => situer(n, +la, +lo, +hab)))
+        || (enFrance() && await essayer(() => communes('boost=population&limit=10&nom=' + encodeURIComponent(q))))
+        || await essayer(() => osm(q));
+      if (tour !== tourGpx) return;
+      if (!c && panne) throw new Error('villes');
+      if (!c) return void (info.textContent = `Je ne trouve pas « ${q} » à moins de 5 km du tracé.`);
       villes = ranger([...villes.filter((v) => v[0] !== c.n), villeDe(c)]); plan(); $('#ville').value = ''; info.textContent = '';
     } catch { info.textContent = 'La recherche des villes ne répond pas. Réessaie plus tard.'; }
   };
