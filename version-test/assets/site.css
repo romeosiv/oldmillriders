@@ -20,8 +20,8 @@ button,input,select{font:inherit;color:inherit}
 .bloc{padding-block:clamp(44px,6vw,72px)}
 .noir{background:#0d0d0d;color:#fff}.blanc{background:#fff}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border:2px solid currentColor;border-radius:99px;background:none;font-weight:700;text-decoration:none;cursor:pointer}
-.b.plein{background:#0d0d0d;border-color:#0d0d0d;color:#fff}.noir .b.plein{background:#fff;border-color:#fff;color:#0d0d0d}
-.b:hover{opacity:.82}
+.b.plein{background:#0d0d0d;border-color:#0d0d0d;color:#fff}.noir .b.plein,.b.plein:hover{background:#ff7a1a;border-color:#ff7a1a;color:#0d0d0d}.noir .b.plein:hover{background:#fff;border-color:#fff}
+.b:not(.plein):hover{opacity:.82}
 .rang{display:flex;flex-wrap:wrap;gap:12px}
 .tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:28px}
 .lien{display:inline-flex;align-items:center;min-height:44px}
@@ -30,10 +30,10 @@ button,input,select{font:inherit;color:inherit}
 .pile{display:flex;flex-direction:column;gap:20px}
 .bientot{background:#ff7a1a;color:#0d0d0d;font-weight:700;padding:6px 14px;border-radius:99px;align-self:flex-start}
 
-.site{padding-block:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:32px}
+.site{border-top:8px solid #ff7a1a;padding-block:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:32px}
 .site a{display:inline-flex;align-items:center;min-height:46px;text-decoration:none}
 .site .nom{gap:12px;font-weight:700;font-size:23px;letter-spacing:-.03em}.site .nom img{height:40px;width:auto}
-.site nav{display:flex;gap:24px}.site nav a:hover,.site nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.site nav{display:flex;gap:24px}.site nav a:hover,.site nav a[aria-current]{text-decoration:underline 3px #ff7a1a;text-underline-offset:8px}
 .site .icone{min-width:44px;justify-content:center;margin-left:-8px}
 .pied{padding-block:32px;display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between}
 .pied ul{display:flex;flex-wrap:wrap;gap:4px 24px}
@@ -59,9 +59,9 @@ button,input,select{font:inherit;color:inherit}
 .carte>span:first-child{position:relative;display:block}.carte img{width:100%;aspect-ratio:1;object-fit:cover}
 .carte .bientot{position:absolute;left:16px;top:16px}
 .carte .t{display:flex;justify-content:space-between;gap:16px}
-.carte:hover .gros{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.trip img{aspect-ratio:4/3}.trip svg{position:absolute;right:0;bottom:0;width:104px;height:104px;background:#0d0d0d}.trip svg path{fill:none;stroke:#fff;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
-.piece{background:#e5e5e5;gap:0}.piece .txt{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}.piece .txt>:last-child{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.carte:hover .gros{text-decoration:underline 3px #ff7a1a;text-underline-offset:4px}
+.trip img{aspect-ratio:4/3}.trip svg{position:absolute;right:0;bottom:0;width:104px;height:104px;background:#0d0d0d}.trip svg path{fill:none;stroke:#ff7a1a;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.piece{background:#e5e5e5;gap:0}.piece .txt{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}.piece .txt>:last-child{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:underline 3px #ff7a1a;text-underline-offset:6px}
 .quatre{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.demande svg{width:100%;aspect-ratio:1;background:#ff7a1a}.demande .bientot{background:#0d0d0d;color:#fff}
 .insta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(30%,180px),1fr));gap:8px}.insta a{position:relative}.insta img{width:100%;aspect-ratio:3/4;object-fit:cover}.insta svg{position:absolute;right:8px;top:8px}
 .profil{display:flex;align-items:center;gap:18px;text-decoration:none}.profil img{width:96px;height:96px;border-radius:50%}
