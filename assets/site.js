@@ -35,7 +35,7 @@
   const q = $('#cherche');
   if (q) {
     let moto = '';
-    const pieces = $$('.piece'), choix = $$('[data-moto-choix]');
+    const pieces = $$('.piece:not(.demande)'), choix = $$('[data-moto-choix]');
     const maj = () => {
       const mots = simple(q.value).split(' ').filter(Boolean);
       let n = 0;
