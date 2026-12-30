@@ -105,14 +105,14 @@
       const ligne = L.polyline(pts, { color: '#0d0d0d', weight: 4, dashArray: fond.dataset.etapes ? '2 9' : null }).addTo(carte);
       carte.fitBounds(ligne.getBounds(), { padding: [24, 24] });
       const tuiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(carte);
-      tuiles.once('tileload', () => $('svg', fond)?.remove());
+      tuiles.once('tileload', () => $(':scope > svg', fond)?.remove());
       z.style.background = 'transparent';
       const rond = (p, c, t) => L.circleMarker(p, { radius: 8, color: '#0d0d0d', weight: 3, fillColor: c, fillOpacity: 1 }).addTo(carte).bindTooltip(t);
       JSON.parse($('#villes').textContent).forEach(([n, la, lo, cote]) => L.circleMarker([la, lo], { radius: 5, color: '#0d0d0d', weight: 3, fillColor: '#ffffff', fillOpacity: 1 }).addTo(carte).bindTooltip(n, { permanent: true, direction: cote, className: 'ville', offset: { right: [6, 0], left: [-6, 0], top: [0, -5], bottom: [0, 5] }[cote] }));
       const boucle = L.latLng(pts[0]).distanceTo(pts.at(-1)) < 1500;
       if (!boucle) rond(pts.at(-1), '#ffffff', 'Arrivée');
       rond(pts[0], '#ff7a1a', boucle ? 'Départ et arrivée' : 'Départ');
-      let echec = 0; tuiles.on('tileerror', () => { if (++echec === 4 && $('svg', fond)) { carte.remove(); z.remove(); } });
+      let echec = 0; tuiles.on('tileerror', () => { if (++echec === 4 && $(':scope > svg', fond)) { carte.remove(); z.remove(); } });
     };
     document.head.append(css);
   }

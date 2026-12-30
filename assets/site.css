@@ -3,7 +3,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#e5e5e5;color:#0d0d0d;font:17px/1.5 'Space Grotesk',system-ui,sans-serif}
-img,svg,video{display:block}
+img,svg,video{display:block}.leaflet-control svg{display:inline!important}
 img{height:auto}
 a{color:inherit}
 h1,h2,h3,p,figure,dl,dd,ul,ol{margin:0}
@@ -73,7 +73,7 @@ select,input[type=search]{width:100%;min-height:50px;padding:0 14px;border:2px s
 
 .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:20px;padding-block:28px}.chiffres dd{font-size:clamp(23px,2.6vw,30px);font-weight:700;letter-spacing:-.03em}
 .recit{align-items:flex-start}.recit>div{flex:1 1 340px}.recit>.plan{flex:1.3 1 420px}
-.plan .fond{background:#fff;height:480px;position:relative;isolation:isolate}.plan svg{width:100%;height:100%}
+.plan .fond{background:#fff;height:480px;position:relative;isolation:isolate}.plan .fond>svg{width:100%;height:100%}
 .plan p{margin-top:10px;font-size:15px}
 .photos{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}
 .photos button{flex:none;border:0;padding:0;background:none;cursor:zoom-in;scroll-snap-align:center;position:relative}
@@ -105,5 +105,5 @@ dialog .fermer{top:8px;right:12px}dialog .avant{left:12px;bottom:8px}dialog .apr
 .devis .case{flex-direction:row;gap:12px;align-items:flex-start;font-weight:500}.devis .case input{flex:none;width:24px;min-height:24px;height:24px;margin:0;accent-color:#0d0d0d}
 .devis .piege{position:absolute;left:-9999px}
 .devis [role=alert]:not(:empty){background:#ff7a1a;padding:12px 16px;font-weight:700}
-.plan circle{fill:#fff;stroke:#0d0d0d;stroke-width:4}.plan text{font-size:20px;font-weight:700;fill:#0d0d0d;stroke:#fff;stroke-width:6px;stroke-linejoin:round;paint-order:stroke}
+.plan .fond>svg circle{fill:#fff;stroke:#0d0d0d;stroke-width:4}.plan .fond>svg text{font-size:20px;font-weight:700;fill:#0d0d0d;stroke:#fff;stroke-width:6px;stroke-linejoin:round;paint-order:stroke}
 .leaflet-tooltip.ville{padding:0 2px;border:0;background:none;box-shadow:none;color:#0d0d0d;font:700 14px 'Space Grotesk',sans-serif;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff,0 0 5px #fff}.leaflet-tooltip.ville::before{display:none}
