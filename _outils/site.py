@@ -91,10 +91,35 @@ for t in T:
     def cadre(cote, marge, e):
         q = (cote - 2 * marge) / max(x1 - x0, y1 - y0)
         return trait([(marge + (x - x0) * q + (cote - 2 * marge - (x1 - x0) * q) / 2, marge + (y - y0) * q + (cote - 2 * marge - (y1 - y0) * q) / 2) for x, y in P], e)
-    t['mini'], t['plan'] = cadre(100, 8, .7), cadre(600, 40, .5)
+    t['mini'] = cadre(100, 8, .7)
     t['url'] = f"/trips/{t['slug']}/"
     j = t['jours']; t['duree'] = '½ journée' if j == .5 else '1 jour' if j == 1 else f'{j:g} jours'
     t['img'] = f"/img/trips/{t['slug']}/"
+# Villes posées sur le tracé : chaque nom va au côté le plus libre (tracé, autres noms, bords).
+VILLES = json.load(open('_outils/villes.json'))
+def plan_villes(t):
+    P = [F(*p) for p in t['trace']]; x0, x1, y0, y1 = min(p[0] for p in P), max(p[0] for p in P), min(p[1] for p in P), max(p[1] for p in P)
+    q = min(430 / (x1 - x0), 500 / (y1 - y0)); dx, dy = 300 - (x0 + x1) / 2 * q, 300 - (y0 + y1) / 2 * q
+    Q = [(x * q + dx, y * q + dy) for x, y in P]; dense = []
+    for (a, b), (c, d) in zip(Q, Q[1:]):
+        n = int(math.hypot(c - a, d - b) / 5) + 1; dense += [(a + (c - a) * i / n, b + (d - b) * i / n) for i in range(n)]
+    pts = [(n, *(lambda f: (f[0] * q + dx, f[1] * q + dy))(F(la, lo))) for n, la, lo in VILLES[t['slug']]]
+    pris, h, dirs = [], '', {}
+    for n, x, y in pts:
+        w = len(n) * 10.8 + 4; best = None
+        for k, (bx, by, anc, cote) in enumerate([(x + 13, y - 12, 'start', 'right'), (x - 13 - w, y - 12, 'end', 'left'), (x - w / 2, y - 38, 'middle', 'top'), (x - w / 2, y + 13, 'middle', 'bottom'), (x + 9, y - 32, 'start', 'right'), (x + 9, y + 8, 'start', 'right'), (x - 9 - w, y - 32, 'end', 'left'), (x - 9 - w, y + 8, 'end', 'left')]):
+            dehors = max(0, 4 - bx) + max(0, bx + w - 596) + max(0, 2 - by) + max(0, by + 26 - 598)
+            choc = sum(bx < c + 4 and bx + w > a - 4 and by < d and by + 25 > b for a, b, c, d in pris)
+            ronds = sum(bx - 8 < u < bx + w + 8 and by - 6 < v < by + 31 for m, u, v in pts if m != n)
+            sur = sum(bx < u < bx + w and by + 3 < v < by + 24 for u, v in dense)
+            note = dehors * 60 + choc * 900 + ronds * 400 + sur * 9 + k
+            if best is None or note < best[0]: best = (note, bx, by, anc, cote, w)
+        note, bx, by, anc, cote, w = best; pris.append((bx, by, bx + w, by + 25)); dirs[n] = cote
+        if note > 380: print('  nom serré :', t['n'], n, round(note))
+        h += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="7"/><text x="{bx if anc == "start" else bx + w if anc == "end" else x:.0f}" y="{by + 19:.0f}" text-anchor="{anc}">{n}</text>'
+    t['plan'], t['noms'] = trait(Q, .5), h
+    t['villes'] = [[n, la, lo, dirs[n]] for n, la, lo in VILLES[t['slug']]]
+for t in T: plan_villes(t)
 REGIONS = ['Alpes', 'Corse', 'Beaujolais', 'Auvergne', 'Lot et Dordogne']
 assert {t['region'] for t in T} == set(REGIONS), {t['region'] for t in T}
 
@@ -185,7 +210,7 @@ for i, t in enumerate(T):
     etapes = t['points_de_passage']
     page(t['url'], t['titre'], f"{t['titre']} : {t['km']} km, {t['duree']}, niveau {t['niveau'].lower()}. Texte, photos, carte et tracé GPX.", f'''<section class="noir duo"><div><a class="lien" href="/trips/">Tous les trips</a><h1>{t['titre']}</h1><div class="rang"><a class="b plein" href="/{quote(t['gpx'])}" download>Télécharger le GPX</a><button type="button" class="b" id="partager">Partager</button></div><p id="partage" role="status"></p></div><img src="{t['img']}grande.webp" alt="{t['titre']}"></section>
 <dl class="blanc pad chiffres">{''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in [('Distance', f"{t['km']} km"), ('Durée', t['duree']), ('Altitude max', t['altitude']), ('Niveau', t['niveau']), ('Terrain', t['terrain'])])}</dl>
-<section class="pad bloc cote recit"><div class="grand texte"><h2 style="font-size:32px;margin:0 0 20px">Le trip</h2>{texte}</div><div class="plan"><div class="fond" data-leaflet="/assets/leaflet/"{' data-etapes="1"' if etapes else ''}><svg viewBox="0 0 600 600" role="img" aria-label="Tracé du trip"><path d="{t['plan']}" fill="none" stroke="#0d0d0d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"{' stroke-dasharray="2 9"' if etapes else ''}/></svg></div>{'<p>Ce GPX contient les points de passage : c’est le GPS qui calcule la route entre eux.</p>' if etapes else ''}<script type="application/json" id="trace">{json.dumps(t['trace'], separators=(',', ':'))}</script></div></section>
+<section class="pad bloc cote recit"><div class="grand texte"><h2 style="font-size:32px;margin:0 0 20px">Le trip</h2>{texte}</div><div class="plan"><div class="fond" data-leaflet="/assets/leaflet/"{' data-etapes="1"' if etapes else ''}><svg viewBox="0 0 600 600" role="img" aria-label="Tracé du trip, avec {', '.join(v[0] for v in t['villes'])}"><path d="{t['plan']}" fill="none" stroke="#0d0d0d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"{' stroke-dasharray="2 9"' if etapes else ''}/>{t['noms']}</svg></div>{'<p>Ce GPX contient les points de passage : c’est le GPS qui calcule la route entre eux.</p>' if etapes else ''}<script type="application/json" id="trace">{json.dumps(t['trace'], separators=(',', ':'))}</script><script type="application/json" id="villes">{json.dumps(t['villes'], ensure_ascii=False, separators=(',', ':'))}</script></div></section>
 <section class="blanc bloc"><h2 class="pad" style="font-size:32px;margin-bottom:24px">Les photos</h2><div class="photos pad" tabindex="0" role="group" aria-label="Photos du trip, à faire défiler">{ph}</div></section>
 <section class="pad bloc"><h2 style="font-size:32px;margin-bottom:28px">On repart où ?</h2><div class="grille">{''.join(carte_trip(x, 'h3') for x in autres)}</div></section>
 <dialog id="galerie" aria-label="Photos en grand"><div></div><p></p><button type="button" class="fermer" aria-label="Fermer">×</button><button type="button" class="avant" aria-label="Photo précédente">‹</button><button type="button" class="apres" aria-label="Photo suivante">›</button></dialog>''', '/trips/', f"{t['img']}grande.webp")
