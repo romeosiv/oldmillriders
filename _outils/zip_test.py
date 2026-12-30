@@ -7,8 +7,8 @@ from PIL import Image
 
 def leger(f):
     i = Image.open(f)
-    i.thumbnail((960, 960), Image.LANCZOS)
-    i.save(f + '.tmp', 'WEBP', quality=48, method=6)
+    i.thumbnail((840, 840), Image.LANCZOS)
+    i.save(f + '.tmp', 'WEBP', quality=42, method=6)
     if os.path.getsize(f + '.tmp') < os.path.getsize(f): os.replace(f + '.tmp', f)
     else: os.remove(f + '.tmp')
 
@@ -22,4 +22,4 @@ if __name__ == '__main__':
     shutil.make_archive(z[:-4], 'zip', d)
     mo = os.path.getsize(z) / 1e6
     print(f'{mo:.1f} Mo')
-    if mo > 24: sys.exit('trop lourd pour Cloudflare Drop (25 Mo)')
+    if mo > 23.5: sys.exit('trop lourd pour Cloudflare Drop (25 Mo)')
