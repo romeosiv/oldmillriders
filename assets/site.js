@@ -62,7 +62,7 @@
   // Page d'un trip : partage
   const partage = $('#partager');
   if (partage) partage.addEventListener('click', async () => {
-    const u = $('link[rel=canonical]').href;
+    const u = location.href.split('#')[0];
     try {
       if (navigator.share) return await navigator.share({ title: document.title, url: u });
       await navigator.clipboard.writeText(u); $('#partage').textContent = 'Lien copié.';
@@ -141,6 +141,7 @@
       bouton.disabled = false;
       if (champs.reduce((t, c) => t + (c.files[0]?.size || 0), 0) > 9.5e6) return void (alerte.textContent = 'Les photos sont trop lourdes. Enlèves-en une, ou choisis des photos plus petites.');
       if (devis.dataset.apercu) return void (alerte.textContent = 'Ceci est un aperçu : la demande est bien remplie, mais rien n’est envoyé.');
+      devis._next.value = new URL('/shop/demande-recue/', location.origin).href;
       devis.submit();
     });
   }

@@ -1,16 +1,20 @@
 """Fabrique toutes les pages du site à partir des textes ci-dessous et de trips.json.
    python3 _outils/site.py                    écrit les pages à la racine du dépôt
+   python3 _outils/site.py --test DOSSIER     écrit un site de test complet, à héberger à une autre adresse (caché de Google)
    python3 _outils/site.py --apercu DOSSIER   écrit une copie à ouvrir hors ligne (liens relatifs, rien n'est envoyé)"""
 import base64, json, math, os, re, shutil, sys
 from urllib.parse import quote
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(R)
 APERCU = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == '--apercu' else None
+TEST = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == '--test' else None
 DOM, MAIL, IG = 'https://oldmillriders.fr', 'team@oldmillriders.fr', 'https://www.instagram.com/old_mill_riders/'
 FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSeWCsgR-2JmqIF3gpvUY6dFdYXxhUgeDT7Bw0baK5dUGDgXwg/viewform?embedded=true'
 IGI = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>'
 JOUER = '<circle cx="12" cy="12" r="12" fill="#0d0d0d"/><path d="M9.5 7.5v9l7-4.5z" fill="#fff"/>'
+APPLI = '' if APERCU else '\n<link rel="manifest" href="/assets/appli.webmanifest"><link rel="apple-touch-icon" href="/img/appli-180.png"><meta name="theme-color" content="#0d0d0d"><meta name="apple-mobile-web-app-title" content="Old Mill Riders">'
 PAGES = []
+BANDEAU = '\n<p class="pad" style="background:#ff7a1a;font-weight:700;padding-block:8px">Version de test. Le site officiel est <a href="https://oldmillriders.fr/">oldmillriders.fr</a>.</p>' if TEST else ''
 
 def ecrire(url, h):
     h = re.sub(r'>[^<]+', lambda m: re.sub(r' (?=[!?:;»])|(?<=«) ', '\u00a0', m[0]), h)  # espaces insécables
@@ -26,14 +30,14 @@ def ecrire(url, h):
             if not chemin or chemin.endswith('/'): chemin += 'index.html'
             return m[1] + haut + chemin + ('#' + ancre if ancre else '') + '"'
         h = re.sub(r'((?:href|src|poster|data-[a-z]+)=")/(?!/)([^"]*)"', rel, h)
-    f = os.path.join(APERCU or '.', url.strip('/') + ('/index.html' if url.strip('/') else 'index.html') if url.endswith('/') else url.lstrip('/'))
+    f = os.path.join(APERCU or TEST or '.', url.strip('/') + ('/index.html' if url.strip('/') else 'index.html') if url.endswith('/') else url.lstrip('/'))
     os.makedirs(os.path.dirname(f) or '.', exist_ok=True)
     open(f, 'w').write(h)
 
 def page(url, titre, desc, corps, actif='', image='/img/accueil.webp', index=True):
     if index: PAGES.append(url)
     nav = ''.join(f'<a href="{u}"{" aria-current=page" if u == actif else ""}>{t}</a>' for t, u in [('Shop', '/shop/'), ('Trips', '/trips/'), ('La Bande', '/la-bande/')])
-    robots = '' if index and not APERCU else '\n<meta name="robots" content="noindex">'
+    robots = '' if index and not APERCU and not TEST else '\n<meta name="robots" content="noindex">'
     t = titre if url == '/' else titre + ' | Old Mill Riders'
     ecrire(url, f'''<!doctype html>
 <html lang="fr">
@@ -49,12 +53,12 @@ def page(url, titre, desc, corps, actif='', image='/img/accueil.webp', index=Tru
 <meta property="og:url" content="{DOM}{url}">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/img/moulin-noir.png">
+<link rel="icon" type="image/png" href="/img/moulin-noir.png">{APPLI}
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
 <body>
-<a class="saut" href="#contenu">Aller au contenu</a>
+<a class="saut" href="#contenu">Aller au contenu</a>{BANDEAU}
 <header class="site noir pad"><a class="nom" href="/"><img src="/img/moulin-blanc.png" alt="">Old Mill Riders</a>
 <nav aria-label="Menu principal">{nav}<a class="icone" href="{IG}" aria-label="Instagram">{IGI}</a></nav></header>
 <main id="contenu">
@@ -227,14 +231,22 @@ page('/confidentialite/', 'Politique de confidentialité', 'Politique de confide
 page('/404.html', 'Page introuvable', 'Cette page n’existe pas.', '<section class="noir pad bloc pile" style="min-height:60vh;justify-content:center"><h1>Mauvaise route</h1><p class="grand">Cette page n’existe pas ou a déménagé.</p><div class="rang"><a class="b plein" href="/">Retour à l’accueil</a><a class="b" href="/trips/">Voir les trips</a></div></section>', index=False)
 
 # ---------- anciennes adresses, plan du site ----------
-if not APERCU:
+if not APERCU and not TEST:
     for vieux, neuf in {'home.html': '/', 'LeShop.html': '/shop/', 'trips.html': '/trips/', 'labande.html': '/la-bande/', 'politique-confidentialite.html': '/confidentialite/'}.items():
         js = 'location.replace("%s"+location.search+location.hash)' % neuf
         if vieux == 'trips.html':
             js = 'var t=%s[location.hash.slice(1)];location.replace(t||"/trips/")' % json.dumps({f"trip-{t['n']:02}": t['url'] for t in T}, separators=(',', ':'))
         open(vieux, 'w').write(f'<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>Old Mill Riders</title><link rel="canonical" href="{DOM}{neuf}"><script>{js}</script><meta http-equiv="refresh" content="1; url={neuf}"></head><body><a href="{neuf}">Cette page a déménagé</a></body></html>\n')
-    open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{DOM}{u}</loc></url>\n' for u in PAGES) + '</urlset>\n')
-    open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOM}/sitemap.xml\n')
+if not APERCU:
+    if TEST:
+        # pas de Disallow : Google doit pouvoir lire le noindex
+        open(f'{TEST}/robots.txt', 'w').write('User-agent: *\nAllow: /\n')
+        open(f'{TEST}/_headers', 'w').write('/*\n  X-Robots-Tag: noindex\n')
+        for d in ('assets', 'img'): shutil.copytree(d, f'{TEST}/{d}', dirs_exist_ok=True)
+        for f in {t['gpx'] for t in T} | {'auvergne.mp4'}: shutil.copy(f, TEST)
+    else:
+      open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{DOM}{u}</loc></url>\n' for u in PAGES) + '</urlset>\n')
+      open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOM}/sitemap.xml\n')
 else:
     shutil.copytree('assets', f'{APERCU}/assets', dirs_exist_ok=True)
     shutil.rmtree(f'{APERCU}/assets/leaflet')
