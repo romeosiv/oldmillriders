@@ -14,7 +14,7 @@ IGI = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="
 JOUER = '<circle cx="12" cy="12" r="12" fill="#0d0d0d"/><path d="M9.5 7.5v9l7-4.5z" fill="#fff"/>'
 APPLI = '' if APERCU else '\n<link rel="manifest" href="/assets/appli.webmanifest"><link rel="apple-touch-icon" href="/img/appli-180.png"><meta name="theme-color" content="#0d0d0d"><meta name="apple-mobile-web-app-title" content="Old Mill Riders">'
 PAGES = []
-BANDEAU = '\n<p class="pad" style="background:#ff7a1a;font-weight:700;padding-block:8px">Version de test. Le site officiel est <a href="https://oldmillriders.fr/">oldmillriders.fr</a>.</p>' if TEST else ''
+BANDEAU = '\n<p class="pad" style="background:#fff;font-size:15px;padding-block:6px">Version de test. Le site officiel est <a href="https://oldmillriders.fr/">oldmillriders.fr</a>.</p>' if TEST else ''
 
 def ecrire(url, h):
     h = re.sub(r'>[^<]+', lambda m: re.sub(r' (?=[!?:;»])|(?<=«) ', '\u00a0', m[0]), h)  # espaces insécables
