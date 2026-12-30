@@ -1,0 +1,2 @@
+Villes de plus de 1 000 habitants : GeoNames (https://www.geonames.org), licence CC BY 4.0.
+Extrait du paquet npm all-the-cities 3.1.0 (licence MIT). Un fichier par carré de 20 degrés : nom, latitude, longitude, habitants.

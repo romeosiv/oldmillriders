@@ -1,0 +1,5 @@
+Baie aux Huîtres	-19.6944	63.4083	2500
+Fuvahmulah	-0.2988	73.4240	11140
+Hithadhoo	-0.6000	73.0833	9927
+Meedhoo	-0.5833	73.2333	1726
+Port Mathurin	-19.6833	63.4167	6000

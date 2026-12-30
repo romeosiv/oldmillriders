@@ -1,0 +1,78 @@
+28 de Noviembre	-51.5839	-72.2138	4686
+Alto Río Senguer	-45.0410	-70.8198	1700
+Ancud	-41.8707	-73.8162	28020
+Calbuco	-41.7734	-73.1305	12490
+Caleta Olivia	-46.4393	-67.5281	36077
+Camarones	-44.7971	-65.7099	1079
+Castro	-42.4721	-73.7732	29926
+Chaitén	-42.9160	-72.7063	4065
+Chile Chico	-46.5410	-71.7237	2500
+Chonchi	-42.6239	-73.7750	12572
+Cochrane	-47.2557	-72.5695	2867
+Comallo	-41.0299	-70.2678	1306
+Comandante Luis Piedra Buena	-49.9851	-68.9147	4176
+Comodoro Rivadavia	-45.8641	-67.4966	140850
+Coyhaique	-45.5752	-72.0662	45787
+Dalcahue	-42.3785	-73.6501	13076
+Dolavón	-43.3068	-65.7065	2929
+El Bolsón	-41.9605	-71.5334	15537
+El Calafate	-50.3407	-72.2768	8000
+El Maitén	-42.0492	-71.1669	3782
+Esquel	-42.9115	-71.3195	28486
+Futaleufú	-43.1849	-71.8672	1826
+Gaimán	-43.2897	-65.4929	5753
+General Conesa	-40.1041	-64.4559	5595
+Gobernador Costa	-44.0499	-70.5980	2185
+Hoyo de Epuyén	-42.0719	-71.5081	2498
+Ingeniero Jacobacci	-41.3292	-69.5502	5785
+José de San Martín	-44.0503	-70.4697	1453
+La Ensenada	-41.2075	-72.5384	1300
+La Junta	-43.9743	-72.4055	1200
+La Unión	-40.2931	-73.0817	26298
+Lago Puelo	-42.0668	-71.6038	4046
+Las Heras	-46.5419	-68.9359	9303
+Los Antiguos	-46.5497	-71.6309	2047
+Los Menucos	-40.8440	-68.0872	2689
+Maquinchao	-41.2491	-68.7032	2195
+Osorno	-40.5740	-73.1335	135773
+Palena	-43.6188	-71.8043	1690
+Perito Moreno	-46.5900	-70.9297	3588
+Pico Truncado	-46.7949	-67.9573	14985
+Piedra del Águila	-40.0481	-70.0741	3372
+Pilcaniyeu	-41.1229	-70.7215	1467
+Puerto Aysén	-45.4030	-72.6918	16936
+Puerto Chacabuco	-45.4667	-72.8167	1243
+Puerto Cisnes	-44.7474	-72.6970	2507
+Puerto Deseado	-47.7503	-65.8938	10237
+Puerto Madryn	-42.7692	-65.0385	64555
+Puerto Montt	-41.4693	-72.9424	160054
+Puerto Natales	-51.7299	-72.5060	20000
+Puerto Santa Cruz	-50.0191	-68.5232	3397
+Puerto Varas	-41.3195	-72.9854	24958
+Punta Arenas	-53.1548	-70.9113	117430
+Purranque	-40.9130	-73.1591	13619
+Puyehue	-40.6594	-72.6017	3932
+Quellón	-43.1182	-73.6166	21823
+Rada Tilly	-45.9246	-67.5542	6208
+Rawson	-43.3002	-65.1023	26335
+Río Bueno	-40.3349	-72.9556	15456
+Río Gallegos	-51.6226	-69.2181	85700
+Río Grande	-53.7877	-67.7095	52681
+Río Mayo	-45.6857	-70.2580	2939
+Río Pico	-44.1790	-71.3685	1386
+Río Turbio	-51.5359	-72.3367	6650
+San Antonio Oeste	-40.7319	-64.9477	16966
+San Carlos de Bariloche	-41.1456	-71.3082	95394
+San Julián	-49.3055	-67.7274	6143
+San Martín de los Andes	-40.1579	-71.3534	23519
+Sarmiento	-45.5881	-69.0700	8292
+Sierra Colorada	-40.5849	-67.7567	1374
+Sierra Grande	-41.6060	-65.3557	6978
+Tolhuin	-54.5108	-67.1955	3000
+Trelew	-43.2490	-65.3050	93442
+Trevelin	-43.0858	-71.4639	6395
+Ushuaia	-54.8108	-68.3159	58028
+Valcheta	-40.6799	-66.1628	3596
+Viedma	-40.8135	-62.9967	48940
+Villa La Angostura	-40.7617	-71.6463	7526
+Yacimiento Río Turbio	-51.5732	-72.3508	6650
